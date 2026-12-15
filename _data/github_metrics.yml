@@ -1,10 +1,10 @@
 # Auto-updated by scripts/update_github_metrics.js.
 # Values are generated at build time and used as homepage metadata.
-updated_at: "2026-12-07T23:53:13.443Z"
+updated_at: "2026-12-15T07:45:56.475Z"
 
 gamingagent:
   repo: "lmgame-org/GamingAgent"
-  stars: 1018
+  stars: 1017
   forks: 109
   total_commits: 554
   user_commits: 254
@@ -27,20 +27,20 @@ nanorollout:
 
 grl:
   repo: "lmgame-org/GRL"
-  stars: 67
+  stars: 68
   forks: 12
   total_commits: 164
   user_commits: 164
   metrics:
     - "164 commits"
-    - "67 stars"
+    - "68 stars"
     - "multi-turn RL"
 
 tunix:
   repo: "google/tunix"
-  stars: 2531
-  forks: 396
-  total_commits: 2784
+  stars: 2543
+  forks: 398
+  total_commits: 2969
   user_commits: 11
   metrics:
     - "11 commits"
